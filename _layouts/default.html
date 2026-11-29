@@ -12,14 +12,26 @@ published: true
 
 	<body>
 
-		{% include header.html %}
-		{% include socmed.html %}
-
-		<div id="content">
-			{{ content }}
+		<div class="site-switcher-container">
+			<div class="site-switcher">
+				<span class="site-switcher-brand" aria-hidden="true">MS</span>
+				<nav class="site-switcher-links" aria-label="Site navigation">
+					<a href="https://minggusore.com/minggu-sore"><span>Minggu Sore</span></a>
+					<a href="{{ '/' | relative_url }}" {% if page.url == '/' or page.url == '/index.html' %}aria-current="page"{% else %}aria-current="true"{% endif %}><span>Blog</span></a>
+				</nav>
+			</div>
 		</div>
 
-		{% include footer.html %}
+		<div class="blog-body">
+			{% include header.html %}
+			{% include socmed.html %}
+
+			<div id="content">
+				{{ content }}
+			</div>
+
+			{% include footer.html %}
+		</div>
 
 	</body>
 
