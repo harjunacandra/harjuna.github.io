@@ -1,3 +1,17 @@
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../webfonts/JetBrainsMono-Regular.woff2") format("woff2");
+}
+
+.post-index,
+.post-index .code {
+  font-family: "JetBrains Mono", monospace;
+  font-variant-ligatures: none;
+}
+
 :root {
   color-scheme: dark;
   --background: #000;
