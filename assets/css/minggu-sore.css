@@ -87,12 +87,6 @@ body {
   padding-inline: 15px;
 }
 
-@media (max-width: 1190px) {
-  .site-switcher-container {
-    display: none;
-  }
-}
-
 .site-switcher {
   display: flex;
   gap: 25px;
@@ -143,7 +137,6 @@ body {
 }
 
 .icon-home { --icon-color: #5ccb81; }
-.icon-dashboard { --icon-color: var(--accent); }
 .icon-linkedin { --icon-color: #55a8ef; }
 .icon-facebook { --icon-color: #548dff; }
 .icon-x,
