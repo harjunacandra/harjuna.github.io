@@ -36,9 +36,10 @@
 .post-index-heading {
   margin: 0 0 9px;
   padding-inline: 18px;
-  color: var(--text-muted);
+  color: #b9b9b9;
   font-size: 14px;
   font-weight: 400;
+  line-height: 1.6;
   text-transform: uppercase;
 }
 
@@ -47,6 +48,18 @@
   border: 1px solid #0a0a0a;
   border-radius: 5px;
   background: #030303;
+}
+
+@media (max-width: 1190px) {
+  .post-index-heading {
+    margin-bottom: 8.46px;
+    padding-inline: 11px;
+    font-size: 13.16px;
+  }
+
+  .post-index-panel {
+    padding-inline: 10px;
+  }
 }
 
 .post-index-panel h3 {
