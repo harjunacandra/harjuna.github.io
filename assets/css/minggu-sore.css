@@ -66,6 +66,8 @@ a:focus-visible {
   outline-offset: 4px;
 }
 
+.icon-home { --icon-color: #5ccb81; }
+.icon-dashboard { --icon-color: var(--accent); }
 .icon-linkedin { --icon-color: #55a8ef; }
 .icon-facebook { --icon-color: #548dff; }
 .icon-x,
