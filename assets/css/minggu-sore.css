@@ -29,6 +29,58 @@
   --accent: hsl(212 100% 55%);
 }
 
+.post-index {
+  margin-top: 24px;
+}
+
+.post-index-heading {
+  margin: 0 0 9px;
+  padding-inline: 18px;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.post-index-panel {
+  padding: 15px 17px;
+  border: 1px solid #0a0a0a;
+  border-radius: 5px;
+  background: #030303;
+}
+
+.post-index-panel h3 {
+  margin: 20px 0 6px;
+}
+
+.post-index-panel h3:first-child {
+  margin-top: 0;
+}
+
+.post-index-panel ul li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0;
+  padding-block: 5px;
+}
+
+.post-index-panel .title {
+  overflow-wrap: anywhere;
+}
+
+.post-index-panel ul li .post-date {
+  margin: 0;
+  font-size: 12px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+html {
+  scrollbar-gutter: stable;
+}
+
 html,
 body {
   background-color: var(--background);
