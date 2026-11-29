@@ -1,0 +1,114 @@
+:root {
+  color-scheme: dark;
+  --background: #000;
+  --surface: #111;
+  --text: #c4c4c4;
+  --text-highlight: #ededed;
+  --text-muted: #a3a3a3;
+  --separator: #303030;
+  --accent: hsl(212 100% 55%);
+}
+
+html,
+body {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+h1, h2, h3, h4, h5, h6,
+section ul li a,
+.back a::before {
+  color: var(--text-highlight);
+}
+
+time,
+section ul li span,
+article .footnotes,
+.footer {
+  color: var(--text-muted);
+}
+
+a {
+  border-bottom-color: currentColor;
+}
+
+article a,
+article .footnotes .reversefootnote,
+a:hover,
+article a:hover,
+section ul li a:hover {
+  color: var(--accent);
+  border-bottom-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+.logo a {
+  background: var(--surface);
+  border-color: var(--separator);
+}
+
+.logo a:hover,
+.logo a:focus-visible {
+  background: var(--surface);
+  border-color: var(--accent);
+}
+
+blockquote,
+code,
+pre,
+table thead {
+  background-color: var(--surface);
+  border-color: var(--separator);
+}
+
+code {
+  color: var(--text-highlight);
+}
+
+article .divider {
+  background: var(--separator);
+}
+
+article hr {
+  border-bottom-color: var(--separator);
+}
+
+table th {
+  border-bottom-color: var(--background);
+}
+
+mark,
+article .footnote {
+  background-color: var(--accent);
+  color: var(--background);
+}
+
+.highlight :is(.c, .cm, .c1, .cp, .cs, .go, .gp, .w) {
+  color: var(--text-muted);
+}
+
+.highlight :is(.err, .gd, .gd .x, .gr, .gt) {
+  color: #ffaaaa;
+  background-color: #301919;
+}
+
+.highlight :is(.gi, .gi .x) {
+  color: #a6dfad;
+  background-color: #16291b;
+}
+
+.highlight :is(.m, .mf, .mh, .mi, .mo, .il, .no, .nv, .vc, .vg, .vi) {
+  color: #8ad8d3;
+}
+
+.highlight :is(.s, .sb, .sc, .sd, .s2, .se, .sh, .si, .sx, .sr, .s1, .ss) {
+  color: #e7b187;
+}
+
+.highlight :is(.gh, .gu, .kt, .na, .nb, .nc, .ni, .ne, .nf, .nn, .nt, .bp) {
+  color: #a7c8ff;
+}
