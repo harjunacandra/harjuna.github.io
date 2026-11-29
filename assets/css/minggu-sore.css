@@ -7,9 +7,15 @@
 }
 
 .post-index,
-.post-index .code {
+.post-index .code,
+.post-title {
   font-family: "JetBrains Mono", monospace;
   font-variant-ligatures: none;
+}
+
+.post-title {
+  font-weight: 400;
+  overflow-wrap: anywhere;
 }
 
 :root {
@@ -58,6 +64,30 @@ section ul li a:hover {
 a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
+}
+
+.icon-linkedin { --icon-color: #55a8ef; }
+.icon-facebook { --icon-color: #548dff; }
+.icon-x,
+.icon-github { --icon-color: var(--text-highlight); }
+.icon-keybase { --icon-color: #ff9c46; }
+.icon-mail { --icon-color: #f1cb66; }
+
+.color-icon .fa-stack {
+  color: var(--icon-color, inherit);
+}
+
+.color-icon:hover .fa-stack {
+  filter: brightness(1.2);
+}
+
+.x-logo {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
 }
 
 .logo a {
