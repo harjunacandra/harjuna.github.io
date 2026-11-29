@@ -8,12 +8,12 @@
 
 .post-index,
 .post-index .code,
-.post-title {
+.article-title {
   font-family: "JetBrains Mono", monospace;
   font-variant-ligatures: none;
 }
 
-.post-title {
+.article-title {
   font-weight: 400;
   overflow-wrap: anywhere;
 }
@@ -64,6 +64,46 @@ section ul li a:hover {
 a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 4px;
+}
+
+.site-switcher {
+  display: flex;
+  align-items: stretch;
+  gap: 1rem;
+  min-height: 45px;
+  margin-bottom: 1.5rem;
+  padding-inline: 1rem;
+  border: 1px solid var(--separator);
+  border-radius: 5px;
+  background: var(--surface);
+  font: 400 13px/1.6 "JetBrains Mono", monospace;
+  font-variant-ligatures: none;
+}
+
+.site-switcher-brand {
+  display: flex;
+  align-items: center;
+  padding-inline-end: 1rem;
+  border-inline-end: 1px solid var(--separator);
+  color: var(--text-highlight);
+  font-size: 20px;
+}
+
+.site-switcher-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.site-switcher-links a {
+  display: flex;
+  align-items: center;
+  padding-block: 0.25rem;
+  border-bottom: 2px solid transparent;
+}
+
+.site-switcher-links [aria-current] {
+  border-bottom-color: var(--accent);
+  color: var(--text-highlight);
 }
 
 .icon-home { --icon-color: #5ccb81; }

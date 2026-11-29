@@ -1,3 +1,11 @@
+<div class="site-switcher">
+	<span class="site-switcher-brand" aria-hidden="true">MS</span>
+	<nav class="site-switcher-links" aria-label="Site navigation">
+		<a href="https://minggusore.com/">Minggu Sore</a>
+		<a href="{{ '/' | relative_url }}" {% if page.url == '/' or page.url == '/index.html' %}aria-current="page"{% else %}aria-current="true"{% endif %}>Blog</a>
+	</nav>
+</div>
+
 <aside class="logo">
 
 	{% if page.url == '/index.html' or page.url == '/' %}
