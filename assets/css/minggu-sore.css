@@ -136,6 +136,32 @@ body {
   color: #fff;
 }
 
+@media (max-width: 1190px) {
+  .site-switcher-container {
+    margin-top: 7.5px;
+    padding-inline: 10px;
+  }
+
+  .site-switcher {
+    padding-inline: 10px;
+    font-size: 12.22px;
+  }
+
+  .site-switcher,
+  .site-switcher-links {
+    gap: 23.5px;
+  }
+
+  .site-switcher-brand {
+    padding-inline-end: 10px;
+    font-size: 18.8px;
+  }
+
+  .site-switcher-links a {
+    font-size: 14.1px;
+  }
+}
+
 .icon-home { --icon-color: #5ccb81; }
 .icon-linkedin { --icon-color: #55a8ef; }
 .icon-facebook { --icon-color: #548dff; }
