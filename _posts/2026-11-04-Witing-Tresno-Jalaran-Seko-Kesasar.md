@@ -1,6 +1,6 @@
 ---
 published: true
-title: "Walkthrough untuk Game Laknat"
+title: "Witing Tresno Jalaran Seko Kesasar"
 updated: "2026-11-04 16:17"
 ---
 
@@ -32,4 +32,4 @@ Tentu tidak. Saya tahu tidak akan merasakan hal yang sama seperti waktu kecil, p
 
 Lucu juga sebenarnya. Game yang bikin saya emosi hampir tiap hari, kok bisa saya sebut favorit? Orang Jawa bilang, witing tresno jalaran soko kulino. Cinta tumbuh karena terbiasa. Mungkin itu yang terjadi sama Digimon World 3. Game-nya jelas tidak ramah bagi perasaan saya yang sensitif. Tapi sebulan penuh, tiap siang sambil menunggu buka, saya bolak-balik nemuin NPC, grinding, dan kesasar di tempat yang sama.
 
-Witing tresno jalaran soko kesasar nang Mobius Dessert, jingan.
+Witing tresno jalaran seko kesasar nang Mobius Dessert, jingan.
