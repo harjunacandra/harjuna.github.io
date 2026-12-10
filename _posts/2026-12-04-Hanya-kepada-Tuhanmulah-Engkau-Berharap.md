@@ -18,7 +18,7 @@ Dan olala, ketemu Google Fitbit Air Screenless Activity Tracker Pokémon Edition
 
 Sangat tidak wajar. Sangat tidak masuk akal sehat. Fitbit Air biasa saja harusnya dua jutaan. Ini edisi Pokémon, kok malah di bawah sejuta? Saya mencoba positip thinking, siapa tahu benar. Tapi ya tetap tidak masuk akal.
 
-Saya beli juga. Toh secara ekonomi saya gak ada ruginya.
+Setelah berpikir panjang, akhirnya saya checkout juga di keranjang. Toh secara ekonomi saya gak ada ruginya.
 
 "Kalau emang rejeki ya dikirim. Kalau gak ya udah," kata saya dalam hati. Waktu itu saya belinya hari Sabtu, dan saya pikir tokonya memang tutup pas weekend. Sabtu sampai Minggu saya malah harap-harap cemas menunggu gelang itu dikirim. Padahal sebelum beli rasanya sudah siap kalau ternyata tidak dikirim. Nyatanya, masih ada sedikit percikan harapan bahwa gelang kecil yang murah ini betulan akan dikirim.
 
