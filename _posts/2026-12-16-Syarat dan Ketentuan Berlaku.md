@@ -16,7 +16,7 @@ Salah satu skenario yang cukup sering saya mainkan menjelang tidur adalah betapa
 
 Entah kenapa, dalam bayangan saya, orang yang sudah mencapai financial freedom itu pasti malah sibuk mengurusi lele dan ayam. Tentu saja dalam skenario ini saya sudah mencapai financial freedom. Bisa leluasa menjalani hobi dan masih punya cukup uang untuk dibagi-bagikan kepada orang yang membutuhkan, seperti yang sering saya lihat di Facebook Reels.
 
-![Finansial Freedom](/assets/images/general/finansial-freedomjpg)
+![Finansial Freedom](/assets/images/general/finansial-freedom.jpg)
 
 Kadang saya berpikir, apa iya semua itu akan kesampaian? Rasanya kok tidak. Tapi ya bagaimana, salah satu cita-cita saya memang ingin hidup seperti itu.
 
