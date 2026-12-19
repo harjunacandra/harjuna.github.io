@@ -1,6 +1,7 @@
 ---
 published: true
 title: "Patah Hati Pertama"
+date: 2026-12-19 14:15:00 +0700
 updated: "2026-12-19 14:15"
 ---
 

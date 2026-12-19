@@ -1,6 +1,7 @@
 ---
 published: true
 title: "Selesai dengan Diri Sendiri"
+date: 2026-12-19 16:10:00 +0700
 updated: "2026-12-19 16:10"
 ---
 
