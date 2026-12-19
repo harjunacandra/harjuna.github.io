@@ -9,8 +9,8 @@
 #### Tas Tambahan
 - **Hyperlite Vice Versa** — Pouch kecil buat barang yang sering diambil, taruh depan atau samping
 #### Packing Cube
-- **Peak Design Ultralight Packing Cube XXS** — Biar Outerwear di dalam tas gak berantakan
-- **Peak Design Packing Cube Small** — Biar Pakaian Tas di dalam tas gak berantakan
+- **Peak Design Ultralight Packing Cube XXS** — Biar outerwear di dalam tas gak berantakan
+- **Peak Design Packing Cube Small** — Biar pakaian di dalam tas gak berantakan
 #### Pouch
 - **Gossamer Gear Storage Sacks Small** — Kantong pisah-pisah barang kecil di dalam tas
 - **Gossamer Gear Storage Sacks Large** — Versi besarnya
@@ -23,7 +23,7 @@
 - **Montbell Therm-O-Compass** — Kompas kecil ada termometernya, backup kalau GPS mati
 - **Nicron K11 Keychain Light** — Senter gantungan kunci, kecil tapi terang lumayan
 - **HeroClip Mini** — Karabiner yang bisa dikaitin ke mana-mana, sering kepake di luar ekspektasi
-- **ABYStyle ONE PIECE 3D Keychain** — Wajib 🏴‍☠️ Setidaknya agar dunia tahu  di mana aku berdiri dan siapa yang aku bela
+- **ABYStyle ONE PIECE 3D Keychain** — Wajib 🏴‍☠️ Setidaknya agar dunia tahu di mana aku berdiri dan siapa yang aku bela
 - **POP Mart Bikini Bottom Buddies** — Teman perjalanan 🐠
 - **Six Moon Designs Silver Shadow Mini** — Payung hiking ultralight, ringan dan ada perlindungan UV-nya
 

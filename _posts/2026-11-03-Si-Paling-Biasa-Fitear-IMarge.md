@@ -43,25 +43,25 @@ Buat saya, fitting IMarge lebih gampang daripada TG334, dan jauuuuh lebih gampan
 
 Ini penting, karena dari awal memang itu tujuan saya beli IMarge, buat dipakai kerja, bukan buat berantem sama lubang kuping.
 
-###  Suara: Kok nggak ada yang menonjol?
+### Suara: Kok nggak ada yang menonjol?
 
 Ini mungkin terdengar seperti hinaan, padahal justru ini yang saya suka dari IMarge. Tidak ada bagian yang bikin saya langsung bilang, "Wah anjir, bass-nya mendat-mendut!" Tidak ada juga, "Wah, vokalnya!" kayak di TG334. Apalagi, "Wah gila, treble-nya!" kayak di EXT.
 
 Semuanya ya sudah, dengerin musik. Bass ada. Vokal ada. Treble ada. Terus saya dengerin lagu sampai lupa tadi sebenarnya mau ngecek bagian apa.
 
-Bassnya saat pertama kali dengerin, "Loh, mana jedug-jedugnya?" Kalau datang dari GO Live!, bass IMarge awalnya terasa agak membosankan. GO Live! itu mendat-mendut, ada energi di bawah yang bikin lagu langsung terasa fun. IMarge jauh lebih kalem. Bass-nya ada dan cukup, tapi tidak setiap saat datang mengetuk kepala.
+Bass-nya saat pertama kali dengerin, "Loh, mana jedug-jedugnya?" Kalau datang dari GO Live!, bass IMarge awalnya terasa agak membosankan. GO Live! itu mendat-mendut, ada energi di bawah yang bikin lagu langsung terasa fun. IMarge jauh lebih kalem. Bass-nya ada dan cukup, tapi tidak setiap saat datang mengetuk kepala.
 
 Dulu saya kira ini kelemahan. Lama-lama saya malah curiga, jangan-jangan mid-bass GO Live! itulah salah satu yang bikin saya cepat capek. IMarge lebih rata. Bass gitar masih bisa diikuti, kick masih kerasa, tapi setelah bunyi ya sudah, selesai. Tidak berlama-lama nongkrong di kuping. Jadi kalau nyari bass yang brutal, memang salah alamat.
 
 Buat saya? Justru pas buat kerja, haha.
 
-Mid nya Enak. Vokal IMarge tidak semanis TG334. Kalau TG334 bikin saya senyum-senyum sendiri karena vokalnya tebal dan manieeezz, IMarge buat saya lebih netral. Tapi bukan berarti hambar. Vokalnya tetap maju, berbodi, dan posisinya jelas. Female vocal Jepang juga enak, cuma tidak sengaja didorong ke muka seperti di TG334.
+Mid-nya enak. Vokal IMarge tidak semanis TG334. Kalau TG334 bikin saya senyum-senyum sendiri karena vokalnya tebal dan manieeezz, IMarge buat saya lebih netral. Tapi bukan berarti hambar. Vokalnya tetap maju, berbodi, dan posisinya jelas. Female vocal Jepang juga enak, cuma tidak sengaja didorong ke muka seperti di TG334.
 
 Yang saya suka malah naturalnya. Semuanya tidak dibuat-buat. Mungkin justru karena itu saya bisa lompat dari jejepangan ke slow rock, OST game, lalu lagu galau, tanpa merasa ada yang salah.
 
-Treble nya EST yang tidak "EST banget". Nah, ini lucu. IMarge pakai EST. Kalau cuma baca spek, saya langsung waspada. Telinga saya kan agak kampungan kalau ketemu treble. Terlalu ces-ces sedikit, selesai. RE800 dan JH5 Pro sudah mengajarkan itu.
+Treble-nya EST yang tidak "EST banget". Nah, ini lucu. IMarge pakai EST. Kalau cuma baca spek, saya langsung waspada. Telinga saya kan agak kampungan kalau ketemu treble. Terlalu ces-ces sedikit, selesai. RE800 dan JH5 Pro sudah mengajarkan itu.
 
-Tapi EST di IMarge ternyata kalem banget. AIry dan ada ekstensinya, tapi tidak dipamerkan. Simbal tetap keluar cesces, detail  masih ada, tapi tidak ada sensasi treble ditembakkan langsung ke gendang telinga. Kalau treble TG334 halus, IMarge rasanya lebih santai lagi. Kalau yang dicari treble yang bikin "wah", EXT tetap juaranya. 
+Tapi EST di IMarge ternyata kalem banget. Airy dan ada ekstensinya, tapi tidak dipamerkan. Simbal tetap keluar ces-ces, detail masih ada, tapi tidak ada sensasi treble ditembakkan langsung ke gendang telinga. Kalau treble TG334 halus, IMarge rasanya lebih santai lagi. Kalau yang dicari treble yang bikin "wah", EXT tetap juaranya. 
 
 
 ### Teknikal: Jangan berharap sulap
@@ -76,15 +76,15 @@ Clarity/detail. Nah, kalau sampeyan cari IEM buat bongkar rekaman sampai kedenge
 
 Dan saya malah tidak terlalu peduli. Saya beli ini buat dengerin musik, bukan buat kerja lagi setelah pulang kerja.
 
-###  Fatigue: Oh, ternyata ini gunanya IMarge
+### Fatigue: Oh, ternyata ini gunanya IMarge
 
 Nah. Ini alasan saya beli IMarge. GO Live! sebenarnya enak, bahkan fun banget. Masalahnya, setelah dipakai sekian lama, saya capek. Entah karena mid-bass-nya yang terlalu aktif, fitting-nya, atau kombinasi keduanya. EXT dan TG334 tidak bikin capek, tapi bukan barang yang pengen saya bawa ke kantor. IMarge mengisi lubang itu. Bass tidak mendat-mendut terus. Treble tidak nusuk. Vokal tidak teriak. Suaranya juga tidak terlalu sibuk pamer detail. Tinggal colok, putar musik, kerja. Ya ini memang pembelaan saya agar bisa beli earphone baru.
 
 Satu jam. Dua jam. Lalu lupa kalau lagi pakai IEM. Rasanya sama seperti dulu waktu pakai Phonak PFE, walaupun tetap tidak senyaman Phonak yang beneran hilang di kuping.
 
-Lucunya, "lupa waktu waktu mendengarkan" memang salah satu tujuan desain IMarge dari awal. FitEar bilang mereka mengejar suara yang natural dan bikin hanyut sampai pendengar lupa waktu. Kalau begitu, mereka berhasil. Setidaknya di kuping saya.
+Lucunya, "lupa waktu saat mendengarkan" memang salah satu tujuan desain IMarge dari awal. FitEar bilang mereka mengejar suara yang natural dan bikin hanyut sampai pendengar lupa waktu. Kalau begitu, mereka berhasil. Setidaknya di kuping saya.
 
-###   Kesimpulan?
+### Kesimpulan?
 
 Aneh. Kalau dibandingin sama harganya, IMarge ini biasa. Tidak ada yang bikin bengong, tidak ada yang bikin senyum-senyum kayak TG334, tidak ada yang bikin "wah" kayak EXT. Tapi saya suka. Mungkin dari biasa jadi luar biasa. Atau mungkin karena saya orangnya biasa aja, jadi cocoknya sama yang biasa juga. Embuhlah.
 

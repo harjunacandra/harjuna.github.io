@@ -14,13 +14,13 @@ Nah, kali ini saya anggap hujan memang rezeki. Sudah lama rasanya tidak hujan se
 
 Waktu mengantar anak sekolah, wangi hujan bercampur dengan bau-bau lain yang sudah lama tidak saya cium. Wangi jangan wayu nget-ngetan, sayur kemarin yang dipanaskan lagi. Wangi sabun cuci bercampur Molto. Lalu wangi minyak tawon, entah dari orang tua murid yang mana. Bau-bau begitu langsung membawa saya naik mesin waktu, balik ke masa sekolah dan kuliah dulu di kampung. Sedih dan bahagia jadi campur aduk. Sedih karena hidup rasanya gini-gini aja. Tapi tetap bersyukur, karena masih tercukupi.
 
-Saat hidup lagi berantakan, hal kecil semacam ini bisa bikin bahagia. Mood naik, dopamin saya langsung tumpah-tumpah. Saya ingin mencium wangi itu lagi, tapi rasanya tidak elok bolak-balik sekolah anak–rumah cuma buat menghirup wangi yang sak kleraman begitu. Sempat terpikir mau submit cuti. Tapi alasan "ingin santai mencium bau hujan" tidak akan lolos, bahkan oleh akal saya sendiri yang sedang sebenarnya juga tidak sehat-sehat amat.
+Saat hidup lagi berantakan, hal kecil semacam ini bisa bikin bahagia. Mood naik, dopamin saya langsung tumpah-tumpah. Saya ingin mencium wangi itu lagi, tapi rasanya tidak elok bolak-balik sekolah anak–rumah cuma buat menghirup wangi yang sak kleraman begitu. Sempat terpikir mau submit cuti. Tapi alasan "ingin santai mencium bau hujan" tidak akan lolos, bahkan oleh akal saya sendiri yang sebenarnya juga tidak sehat-sehat amat.
 
 Jadi ya, jalan saja. Nikmati yang ada. Kerja, kerja, kerja, udah seperti jargon Presiden sebelum ini.
 
 ![UI Hujan](/assets/images/general/ui-hujan.jpg)
 
-Lanjut.. Perjalanan ke kantor biasanya lewat hutan UI. Habis hujan begini, udaranya jelas juara, tidak ada lawan. Saya jalan pelan-pelan di situ sambil mendengarkan Hujan dari Utopia lewat intercom Cardo dengan speaker JBL, anjay. Dan bukan, itu bukan dari shuffle. Saya sengaja setel manual biar suasananya makin melankolis.
+Lanjut. Perjalanan ke kantor biasanya lewat hutan UI. Habis hujan begini, udaranya jelas juara, tidak ada lawan. Saya jalan pelan-pelan di situ sambil mendengarkan Hujan dari Utopia lewat intercom Cardo dengan speaker JBL, anjay. Dan bukan, itu bukan dari shuffle. Saya sengaja setel manual biar suasananya makin melankolis.
 
 >"Aku selalu bahagia saat hujan turun, kar'na aku dapat mengenangmu untukku sendiri, oh-oh-oh-oh"
 
