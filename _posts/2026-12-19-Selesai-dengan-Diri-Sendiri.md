@@ -59,4 +59,4 @@ Itu pun, menurut istri saya, hasilnya malah seperti gembel yang tidak pernah man
 
 Mungkin memang faktor muka. Orang lain pakai baju seadanya terlihat bersahaja, saya pakai baju yang kurang lebih sama malah terlihat seperti gembel.
 
-Tapi ya sudahlah, komentar istri saya anggap saja pujian. Toh saya sudah selesai dengan diri sendiri. Gembel juga termasuk sederhana, kan?
+Tapi ya sudahlah, komentar istri saya anggap saja pujian. Toh, saya sudah berdamai dengan diri sendiri tentang masalah sandang dan menganggap gembel juga termasuk sederhana.
