@@ -14,7 +14,7 @@ Kapsul biru memang kedengarannya keren. Kita semua punya satu-dua hal yang ingin
 
 Masalahnya, masa lalu bukan dokumen Word yang bisa di-undo.
 
-Kalau saya kembali lalu membetulkan satu hal, bisa jadi hal lain ikut hilang. Saya mungkin tidak ketemu orang-orang yang sekarang saya kenal, atau malah kehilangan orang yang saya sayangi. Hidup saya mungkin kelihatan lebih rapi, tapi isinya orang lain semua. Itu bukan perbaikan. Itu seperti pindahan ke rumah orang. Membayangkannya saja saya sudah sedih sekali
+Kalau saya kembali lalu membetulkan satu hal, bisa jadi hal lain ikut hilang. Saya mungkin tidak ketemu orang-orang yang sekarang saya kenal, atau malah kehilangan orang yang saya sayangi. Hidup saya mungkin kelihatan lebih rapi, tapi isinya orang lain semua. Itu bukan perbaikan. Itu seperti pindahan ke rumah orang. Membayangkannya saja saya sudah sedih sekali.
 
 Jadi kalau dipaksa pilih biru, saya mau nego syaratnya dulu. Saya tidak mau kembali untuk memperbaiki apa-apa.
 
@@ -22,7 +22,7 @@ Saya cuma mau kembali untuk nonton. Tidak masuk lagi ke tubuh saya yang dulu, la
 
 Termasuk kebodohan-kebodohan itu. Soalnya kalau semua yang menyebalkan dihapus, yang tersisa cuma montase hidup bagus. Padahal hidup tidak begitu. Ada senang, susah, malu, bangga, keputusan aneh, dan hari-hari biasa yang dulu terasa membosankan, tapi sekarang malah pengin dilihat lagi. 
 
-Walaupun jujur, saya tidak yakin kuat nonton diri saya yang dulu lama-lama. Anak itu pasti bikin banyak keputusan tolol dengan keyakinan penuh. Baru kena patah hati pertama saja sudah bertingkah seperti dunia kiamat. Saya membayangakan saja jadi pengin ketawa lihatnya, tapi mungkin juga kasihan.
+Walaupun jujur, saya tidak yakin kuat nonton diri saya yang dulu lama-lama. Anak itu pasti bikin banyak keputusan tolol dengan keyakinan penuh. Baru kena patah hati pertama saja sudah bertingkah seperti dunia kiamat. Saya membayangkan saja jadi pengin ketawa lihatnya, tapi mungkin juga kasihan.
 
 *****
 Balik ke masa sekarang. Lalu, apakah saya bahagia sekarang?

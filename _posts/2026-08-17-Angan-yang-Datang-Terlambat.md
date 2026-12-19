@@ -18,15 +18,15 @@ Chord Mojo, di sisi lain, waktu itu berada di kelas barang yang hanya bisa saya 
 
 PK1 akhirnya terbeli juga, dengan cara yang sangat Indonesia: mencicil angan-angan. Saya beli, saya pakai, lalu kecewa sedikit. PK1 tidak jelek, dia cuma Kawasaki ZX6 yang disuruh menarik gerobak. DAC dan amplifier seadanya tidak sanggup mengangkatnya. Vokal memang keluar, tetapi tidak seperti janji orang-orang di forum. Yang terdengar lebih jelas justru penyesalan kecil dari hati, terutama setelah melihat isi kantong yang makin menipis.
 
-PK1 tetap saya simpan di laci bersama kuitansi pembelian, charger nokia bekas dan sachet SIM card yang udah lama. Kadang dipakai, kadang cuma dipandangi sebagai penjaga angan. Dialah pengingat bahwa ada sesuatu yang bisa dimiliki, tetapi belum tentu bisa dinikmati sepenuhnya.
+PK1 tetap saya simpan di laci bersama kuitansi pembelian, charger nokia bekas dan sachet SIM card yang udah lama. Kadang dipakai, kadang cuma dipandangi sebagai penjaga angan.
 
 Hampir satu dekade kemudian, saya membulatkan tekad membeli salah satu wishlist kecil itu. Chord Mojo 2 akhirnya datang pada 16 Agustus 2026 pukul 22.45, tanpa gegap gempita atau seremoni apa pun. Seken, tentu saja.
 
-Pada usia tertentu, barang seken bukan lagi lambang kekalahan. Dia adalah tanda bahwa kita sudah cukup dewasa untuk tidak perlu berpura-pura kaya demi barang baru. Yang penting masih sehat, masih menyala, tidak rusak karena terlalu keras disiksa pemilik lama, dan harganya tidak membuat istri atau saldo rekening mempertanyakan moralitas kita.
+Seken pun tidak apa-apa. Yang penting masih sehat, masih menyala, tidak rusak karena terlalu keras disiksa pemilik lama, dan harganya tidak membuat istri atau saldo rekening mempertanyakan moralitas kita.
 
 Akhirnya, setelah sekian lama, PK1 saya colokkan ke Mojo 2. 
 
-Di situ baru terasa kalau Vokalnya muncul tepat di depan saya. Intim dan Jernih. Seolah penyanyinya duduk di kursi seberang, memandang saya dengan senyum yang terlalu tenang untuk sebuah lagu bernuansa terima kasih kepada mantan presiden yang namanya begitu lekat dengan oligarki.
+Di situ baru terasa kalau vokalnya muncul tepat di depan saya. Intim dan jernih. Seolah penyanyinya duduk di kursi seberang, memandang saya dengan senyum yang terlalu tenang untuk sebuah lagu bernuansa terima kasih kepada mantan presiden yang namanya begitu lekat dengan oligarki.
 
 Saya ikut tersenyum.
 
@@ -35,8 +35,6 @@ Mojo 2 akhirnya punya tenaga cukup untuk mengangkat PK1. Kalau rakyat? Ya, tetap
 
 Hari ini saya bertambah umur. Di luar sana, bendera merah putih dipasang di gang-gang sempit. Negara merayakan kemerdekaan. Di meja saya, Mojo 2 menyala ungu dan PK1 akhirnya berbunyi seperti yang dulu saya bayangkan.
 
-Kemerdekaan saya kecil, seorang bocah dewasa yang akhirnya bisa membeli mainannya impiannya.
-
-Tapi ya gitu, kecil bukan berarti tidak layak dirayakan.
+Kemerdekaan saya kecil, seorang bocah dewasa yang akhirnya bisa membeli mainan impiannya.
 
 MERDEKA!!
